@@ -90,7 +90,7 @@ h1,h2,h3,.maru{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-se
 .opt.on.n{background:var(--navy);box-shadow:inset 0 0 0 5px #fff}.opt.on.g{background:#9a9a9a;box-shadow:inset 0 0 0 4px #fff}
 .opt:active{transform:scale(.92)}
 .ends{display:flex;justify-content:space-between;font-size:13px;font-weight:700;width:min(410px,calc(100% + 28px));margin:8px 0 0 50%;translate:-50% 0}
-.ends span:first-child{color:var(--red)}
+.ends span:last-child{color:var(--red)}
 .chips{display:grid;gap:10px}
 .chips.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
 .chip{min-height:52px;border:2px solid var(--navy);border-radius:14px;background:#fff;color:var(--ink);font:700 15px "Zen Maru Gothic",sans-serif;cursor:pointer;padding:8px 10px}
@@ -297,7 +297,7 @@ PAGES.forEach((p,pi)=>{
   const first=qno+1;
   let body="";
   if(p.qs){
-    body=p.qs.map(t=>{qno++;const id="q"+qno;return `<div class="q" id="${id}"><span class="qn">Q${qno}</span><p class="qt">${t}</p><div class="opts" role="radiogroup" aria-label="Q${qno}">${SC.map((s,v)=>`<button type="button" class="opt ${v===0||v===4?'big':v===2?'xs':'sm'} ${v<2?'p':v===2?'g':'n'}" role="radio" aria-checked="false" aria-label="${s}" data-q="${id}" data-v="${4-v}"></button>`).join('')}</div><div class="ends"><span>あてはまる</span><span>あてはまらない</span></div></div>`}).join('');
+    body=p.qs.map(t=>{qno++;const id="q"+qno;return `<div class="q" id="${id}"><span class="qn">Q${qno}</span><p class="qt">${t}</p><div class="opts" role="radiogroup" aria-label="Q${qno}">${[4,3,2,1,0].map(v=>{const s=SC[v];return `<button type="button" class="opt ${v===0||v===4?'big':v===2?'xs':'sm'} ${v<2?'p':v===2?'g':'n'}" role="radio" aria-checked="false" aria-label="${s}" data-q="${id}" data-v="${4-v}"></button>`}).join('')}</div><div class="ends"><span>あてはまらない</span><span>あてはまる</span></div></div>`}).join('');
   }else{
     body=p.info.map(it=>{qno++;const id="q"+qno;return `<div class="q" id="${id}"><span class="qn">Q${qno}</span><p class="qt">${it.q}</p>${it.multi?'<span class="hint">複数選択できます</span>':''}<div class="chips ${it.g4?'g4':''}" role="${it.multi?'group':'radiogroup'}" aria-label="Q${qno}">${it.o.map(o=>`<button type="button" class="chip ${it.multi?'multi':''}" ${it.multi?'aria-pressed="false"':'role="radio" aria-checked="false"'} data-q="${id}" data-v="${o}">${o}</button>`).join('')}</div></div>`}).join('');
   }
