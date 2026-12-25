@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-55K8RDFD');</script>
+<!-- End Google Tag Manager -->
 <meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -90,7 +97,7 @@ h1,h2,h3,.maru{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-se
 .opt.on.n{background:var(--navy);box-shadow:inset 0 0 0 5px #fff}.opt.on.g{background:#9a9a9a;box-shadow:inset 0 0 0 4px #fff}
 .opt:active{transform:scale(.92)}
 .ends{display:flex;justify-content:space-between;font-size:13px;font-weight:700;width:min(410px,calc(100% + 28px));margin:8px 0 0 50%;translate:-50% 0}
-.ends span:last-child{color:var(--red)}
+.ends span:first-child{color:var(--red)}
 .chips{display:grid;gap:10px}
 .chips.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
 .chip{min-height:52px;border:2px solid var(--navy);border-radius:14px;background:#fff;color:var(--ink);font:700 15px "Zen Maru Gothic",sans-serif;cursor:pointer;padding:8px 10px}
@@ -98,10 +105,10 @@ h1,h2,h3,.maru{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-se
 .hint{display:block;text-align:center;font-size:13px;color:var(--sub);margin:-8px 0 12px}
 .foot{padding:8px 20px 0}
 .err{min-height:22px;text-align:center;color:var(--red);font-size:14px;font-weight:700;margin:0 0 8px}
-.back{display:block;margin:16px auto 0;background:none;border:0;color:var(--sub);font-size:14px;text-decoration:underline;cursor:pointer;min-height:44px}
 /* result */
 .done{text-align:center;padding:26px 20px 0}
-.done h2{margin:0;font-size:clamp(20px,6.6vw,28px);white-space:nowrap;color:var(--red)}
+.done h2{margin:0;font-size:28px;color:var(--red)}
+.done .yours{margin:12px 0 0;font-weight:900;font-size:clamp(17px,5vw,21px);color:var(--navy);letter-spacing:.03em}
 .mos{position:relative;margin:14px 20px 0;border-radius:16px;overflow:hidden;background:#fff}
 .mos img{display:block;width:100%;height:auto}
 .mos .blur h4{margin:0 0 6px;font-size:15px}.mos .blur p{margin:0 0 12px;font-size:14px}
@@ -120,12 +127,18 @@ h1,h2,h3,.maru{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-se
 .cta.go:active,.cta.line:active{animation:none}
 @media(prefers-reduced-motion:reduce){.cta.go,.cta.line{animation:none}}
 .gift{--gold:linear-gradient(135deg,#5c4210 0%,#9c7a2e 14%,#d9bd72 30%,#f8ecc2 42%,#b8923f 56%,#7a5a1c 70%,#c9a75a 84%,#efdba0 100%);margin:36px 20px 28px;padding:3px;border-radius:18px;background:var(--gold);box-shadow:0 8px 24px rgba(92,66,16,.32)}
-.gift{position:relative}.gift .gin{position:relative;border-radius:15px;background:radial-gradient(120% 80% at 50% 0%,#fdf8ec 0%,#fff 55%,#f8f1df 100%);padding:38px 14px 16px;text-align:center}.gift .ghead{position:absolute;z-index:2;top:-15px;left:-2px;right:-2px;height:42px;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#34468c 0%,#1f2b5c 48%,#18224b 100%);box-shadow:0 4px 8px rgba(16,22,52,.28)}.gift .ghead::before{content:"";position:absolute;left:0;right:0;top:4px;bottom:4px;border-top:1px solid rgba(232,207,140,.9);border-bottom:1px solid rgba(232,207,140,.9);pointer-events:none}.gift .ghead span{position:relative;font:800 clamp(15px,4.4vw,18px)/1 "Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;letter-spacing:.1em;padding-left:.1em;white-space:nowrap;background:linear-gradient(180deg,#fff4cf 0%,#f0d58a 45%,#c9a24e 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 1px 0 rgba(0,0,0,.35))}.gift .ghead i{position:absolute;top:9px;width:16px;height:42px;background:linear-gradient(180deg,#24326a,#121a3d)}.gift .ghead .tl{left:-16px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,7px 50%)}.gift .ghead .tr{right:-16px;clip-path:polygon(0 0,100% 0,calc(100% - 7px) 50%,100% 100%,0 100%)}
+.gift{position:relative}.gift .gin{position:relative;border-radius:15px;background:radial-gradient(120% 80% at 50% 0%,#fdf8ec 0%,#fff 55%,#fff 100%);padding:38px 14px 16px;text-align:center}.gift .ghead{position:absolute;z-index:2;top:-15px;left:-2px;right:-2px;height:42px;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#34468c 0%,#1f2b5c 48%,#18224b 100%);box-shadow:0 4px 8px rgba(16,22,52,.28)}.gift .ghead::before{content:"";position:absolute;left:0;right:0;top:4px;bottom:4px;border-top:1px solid rgba(232,207,140,.9);border-bottom:1px solid rgba(232,207,140,.9);pointer-events:none}.gift .ghead span{position:relative;font:800 clamp(15px,4.4vw,18px)/1 "Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;letter-spacing:.1em;padding-left:.1em;white-space:nowrap;background:linear-gradient(180deg,#fff4cf 0%,#f0d58a 45%,#c9a24e 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 1px 0 rgba(0,0,0,.35))}.gift .ghead i{position:absolute;top:9px;width:16px;height:42px;background:linear-gradient(180deg,#24326a,#121a3d)}.gift .ghead .tl{left:-16px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,7px 50%)}.gift .ghead .tr{right:-16px;clip-path:polygon(0 0,100% 0,calc(100% - 7px) 50%,100% 100%,0 100%)}
 
 .gift p{margin:0;font:900 clamp(15px,4.4vw,17px)/1.5 "Zen Maru Gothic",sans-serif;color:var(--navy)}.gift p.gmain{font-size:clamp(21px,6.4vw,26px);line-height:1.35;margin:2px 0;white-space:nowrap}
 .gift p em{font-style:normal;color:var(--navy);background:linear-gradient(transparent 60%,#ffe680 60%)}
 .gift .gframe{margin-top:14px;padding:3px;border-radius:10px;background:var(--gold);box-shadow:0 4px 12px rgba(28,39,82,.2)}
 .gift .gframe img{display:block;width:100%;height:auto;border-radius:7px}
+.gift .know{margin:20px 2px 4px}
+.gift .know ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px;text-align:left}
+.gift .know li{display:flex;align-items:center;gap:12px;font-weight:900;font-size:clamp(15px,4.3vw,17px);line-height:1.5;color:var(--navy)}
+.gift .know li svg{flex:none;width:22px;height:22px}
+.gift .know li b{display:inline-block;font-weight:inherit}
+.gift .know li em{font-style:normal;background:linear-gradient(transparent 60%,#ffe680 60%)}
 .note{font-size:13px;color:var(--sub);text-align:center;margin:10px 20px 0}
 /* loading */
 #s-load{padding:0}
@@ -142,6 +155,10 @@ h1,h2,h3,.maru{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-se
 </style>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-55K8RDFD"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 <main class="app" id="app">
 
 <!-- 1. TOP -->
@@ -167,7 +184,6 @@ h1,h2,h3,.maru{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-se
 <section class="screen" id="s-1"></section>
 <section class="screen" id="s-2"></section>
 <section class="screen" id="s-3"></section>
-<section class="screen" id="s-4"></section>
 
 <!-- 2.5 LOADING -->
 <section class="screen" id="s-load">
@@ -182,16 +198,17 @@ h1,h2,h3,.maru{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-se
 <section class="screen" id="s-line">
   <div class="done">
     <span class="badge">中学受験 合格親子タイプ診断</span>
-    <h2 class="maru" style="margin-top:14px">＼ 診断が完了しました！ ／</h2>
+    <h2 class="maru" style="margin-top:14px">診断が完了しました！</h2>
+    <p class="yours">＼ あなたの合格親子タイプは ／</p>
   </div>
   <div class="mos">
-    <img src="img/result-mosaic8.jpg" alt="診断結果レポートの画像。見出し（あなたのご家庭の特徴・このタイプの強み・このタイプのよくある落とし穴）と東大伴走 塾長 山本渉太のイラスト以外はモザイクと鍵マークで隠れている" width="1080" height="1350">
+    <img src="img/result-mosaic9.jpg" alt="診断結果レポートの画像。見出し（あなたのご家庭の特徴・このタイプの強み・このタイプのよくある落とし穴）と東大伴走 塾長 山本渉太の写真以外はモザイクと鍵マークで隠れている" width="1080" height="1350">
   </div>
   <div class="band" style="padding:16px 20px 6px">
     <p class="lead" style="font-size:clamp(12px,3.3vw,16px)"><span style="display:block;white-space:nowrap">LINE追加で、<em class="mk">診断結果レポート</em>＆</span><span style="display:block;white-space:nowrap">親子タイプに合わせた<em class="mk">塾長からのアドバイス</em>をプレゼント！</span></p>
   </div>
   <div class="foot" style="padding-top:4px">
-    <a class="cta line" id="lineBtn" href="#line-url-tbd"><span class="lbl">診断結果を受け取る <span aria-hidden="true">→</span></span></a>
+    <a class="cta line" id="lineBtn" data-lme-ad-link href="#line-url-tbd"><span class="lbl">診断結果を受け取る <span aria-hidden="true">→</span></span></a>
   </div>
   <div class="gift">
     <div class="ghead"><i class="tl"></i><i class="tr"></i><span>診断結果を受け取った方限定</span></div>
@@ -199,7 +216,14 @@ h1,h2,h3,.maru{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-se
       <p class="gsub" style="white-space:nowrap">塾長による、診断結果に合わせた</p>
       <p class="gmain"><em>特別オンライン無料講座</em></p>
       <p class="gsub">をプレゼント！</p>
-      <div class="gframe"><img src="img/gift-banner2.jpg" alt="中学受験 小4までの偏差値で決まる？！カギは親 SAPIX→麻布→東大卒が解説" width="828" height="454" loading="lazy"></div>
+      <div class="gframe"><img src="img/gift-banner3.jpg" alt="中学受験は家庭学習が9割 ショウタ塾長が診断結果別に徹底解説！ SAPIX→麻布→東大卒が解説" width="1200" height="675" loading="lazy"></div>
+      <div class="know">
+        <ul>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.8l5.2 5.2L20 6.6" fill="none" stroke="#1c2752" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b><em>タイプ別</em>、成績が上がる</b><b>親の関わり方</b></span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.8l5.2 5.2L20 6.6" fill="none" stroke="#1c2752" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>お子さんが<em>自分から勉強を</em></b><b><em>進める</em>ようになる関わり方</b></span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.8l5.2 5.2L20 6.6" fill="none" stroke="#1c2752" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>成績上昇のカギになる、</b><b><em>家庭学習の整え方</em></b></span></li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -211,11 +235,7 @@ const SC=["あてはまる","ややあてはまる","どちらともいえない
 const PAGES=[
  {title:"お子さまについて",art:"childPhoto",photo:true,qs:["塾の宿題に、自分から積極的に取り組む","わからない問題は、自分からすぐに質問できる","新しいことに挑戦したがる","点数や順位が下がると、本気で悔しがる"]},
  {title:"保護者さまについて",art:"parentPhoto",photo:true,qs:["子どもの丸つけや解き直しを、つい手伝ってしまう","迷ったら、情報を集めて調べるほうだ","塾のクラス分けテストの日程や範囲を把握している","子どもが悩んでいたら、すぐ声をかける"]},
- {title:"親子について",art:"bothPhoto",photo:true,qs:["勉強以外の会話も親子でよくしている","休みの日は、家族で過ごす時間をとっている","勉強の計画は、主に保護者が立てている","勉強のことで、親子でぶつかることが多い"]},
- {title:"お子さまの情報",art:"infoPhoto",photo:true,info:[
-   {q:"お子さまの学年を教えてください",o:["小3以下","小4","小5","小6"],g4:true},
-   {q:"いま塾に通っていますか？",o:["集団塾に通っている","個別指導塾・家庭教師を利用している","通信教材のみ","通っていない"],multi:true},
-   {q:"中学受験について、いちばん近いのは？",o:["受験する予定","検討している","今は考えていない"]}]}
+ {title:"親子について",art:"bothPhoto",photo:true,qs:["勉強以外の会話も親子でよくしている","休みの日は、家族で過ごす時間をとっている","勉強の計画は、主に保護者が立てている","勉強のことで、親子でぶつかることが多い"]}
 ];
 /* 仮タイプ（子ども軸×保護者軸の2×2） */
 const CHILD={hi:"ぐんぐん行動",lo:"のびのびマイペース"};
@@ -254,7 +274,6 @@ const ART={
  hero:`<svg viewBox="0 0 400 210" role="img" aria-label="親子のイラスト（仮）">${petals(12)}<path d="M0 210 Q200 120 400 210Z" fill="#fff" opacity=".55"/>${adult(150,52,1.08,"#1c2752","#3a2a20")}${kid(255,95,1.05,"#e8384f")}${book(40,150)}<circle cx="345" cy="58" r="26" fill="#ffd34d"/><text x="345" y="66" font-size="22" text-anchor="middle" font-family="Zen Maru Gothic" font-weight="900" fill="#e8384f">合</text></svg>`,
  childPhoto:`<img src="img/child.jpg" alt="机に向かって勉強する男の子" width="960" height="540" class="photo">`,
  bothPhoto:`<img src="img/both.jpg" alt="母親と子どもが一緒に勉強している様子" width="960" height="640" class="photo">`,
- infoPhoto:`<img src="img/info.jpg" alt="教室で集中して問題を解く子どもたち" width="960" height="640" class="photo">`,
  parentPhoto:`<img src="img/parent.jpg" alt="キッチンで皿洗いをする母親" width="960" height="540" class="photo">`,
  child:`<svg viewBox="0 0 400 150" role="img" aria-label="お子さまのイラスト（仮）"><rect width="400" height="150" fill="#dff2fb"/>${petals(8)}${kid(200,30,1.1,"#e8384f")}${book(70,90)}${book(250,95)}</svg>`,
  parent:`<svg viewBox="0 0 400 150" role="img" aria-label="保護者さまのイラスト（仮）"><rect width="400" height="150" fill="#e4e8f7"/>${petals(8)}${adult(200,10,1,"#1c2752","#3a2a20")}<rect x="60" y="70" width="70" height="56" rx="8" fill="#fff" stroke="#1c2752" stroke-width="3"/><path d="M72 88 H118 M72 100 H110 M72 112 H100" stroke="#4fb3e8" stroke-width="4" stroke-linecap="round"/></svg>`,
@@ -297,12 +316,12 @@ PAGES.forEach((p,pi)=>{
   const first=qno+1;
   let body="";
   if(p.qs){
-    body=p.qs.map(t=>{qno++;const id="q"+qno;return `<div class="q" id="${id}"><span class="qn">Q${qno}</span><p class="qt">${t}</p><div class="opts" role="radiogroup" aria-label="Q${qno}">${[4,3,2,1,0].map(v=>{const s=SC[v];return `<button type="button" class="opt ${v===0||v===4?'big':v===2?'xs':'sm'} ${v<2?'p':v===2?'g':'n'}" role="radio" aria-checked="false" aria-label="${s}" data-q="${id}" data-v="${4-v}"></button>`}).join('')}</div><div class="ends"><span>あてはまらない</span><span>あてはまる</span></div></div>`}).join('');
+    body=p.qs.map(t=>{qno++;const id="q"+qno;return `<div class="q" id="${id}"><span class="qn">Q${qno}</span><p class="qt">${t}</p><div class="opts" role="radiogroup" aria-label="Q${qno}">${SC.map((s,v)=>`<button type="button" class="opt ${v===0||v===4?'big':v===2?'xs':'sm'} ${v<2?'p':v===2?'g':'n'}" role="radio" aria-checked="false" aria-label="${s}" data-q="${id}" data-v="${4-v}"></button>`).join('')}</div><div class="ends"><span>あてはまる</span><span>あてはまらない</span></div></div>`}).join('');
   }else{
     body=p.info.map(it=>{qno++;const id="q"+qno;return `<div class="q" id="${id}"><span class="qn">Q${qno}</span><p class="qt">${it.q}</p>${it.multi?'<span class="hint">複数選択できます</span>':''}<div class="chips ${it.g4?'g4':''}" role="${it.multi?'group':'radiogroup'}" aria-label="Q${qno}">${it.o.map(o=>`<button type="button" class="chip ${it.multi?'multi':''}" ${it.multi?'aria-pressed="false"':'role="radio" aria-checked="false"'} data-q="${id}" data-v="${o}">${o}</button>`).join('')}</div></div>`}).join('');
   }
   const last=pi===PAGES.length-1;
-  $("#s-"+(pi+1)).innerHTML=`<div class="qhead"><span class="badge">中学受験 合格親子タイプ診断</span><div class="prog" aria-hidden="true">${PAGES.map((_,k)=>`<i class="${k<=pi?'on':''}"></i>`).join('')}</div><h2 class="sec">${p.title}</h2></div><div class="vis" style="margin-top:12px">${p.photo?"":'<span class="tag">仮イラスト・差し替え可</span>'}${ART[p.art]}</div>${body}<div class="foot"><p class="err" role="status"></p><button type="button" class="cta" data-next="${pi+1}">${last?'診断結果を見る':'次へ進む <span aria-hidden="true">→</span>'}</button><button type="button" class="back" data-go="${pi}">← 前のページに戻る</button></div>`;
+  $("#s-"+(pi+1)).innerHTML=`<div class="qhead"><span class="badge">中学受験 合格親子タイプ診断</span><div class="prog" aria-hidden="true">${PAGES.map((_,k)=>`<i class="${k<=pi?'on':''}"></i>`).join('')}</div><h2 class="sec">${p.title}</h2></div><div class="vis" style="margin-top:12px">${p.photo?"":'<span class="tag">仮イラスト・差し替え可</span>'}${ART[p.art]}</div>${body}<div class="foot"><p class="err" role="status"></p><button type="button" class="cta" data-next="${pi+1}">${last?'診断結果を見る':'次へ進む <span aria-hidden="true">→</span>'}</button></div>`;
 });
 
 /* answering */
@@ -343,7 +362,16 @@ function loading(){
     if(k>=1){clearInterval(ltimer);setTimeout(()=>show("s-line"),250)}
   },60);
 }
-$("#lineBtn").onclick=e=>{e.preventDefault()};
+/* LINEボタン：押されたことをGTMのカスタムイベント line_button_click として送る（友だち追加の完了ではない）。
+   広告のクリックID（fbclid）はLINEのURLに引き継ぐ。URLが仮（#〜）の間は画面を移動しない */
+try{const c=new URLSearchParams(location.search).get("fbclid");if(c)sessionStorage.setItem("fbclid",c)}catch(_){}
+let lineSent=false;
+$("#lineBtn").onclick=e=>{
+  const a=e.currentTarget,href=a.getAttribute("href");
+  if(!lineSent){lineSent=true;(window.dataLayer=window.dataLayer||[]).push({event:"line_button_click"})}
+  if(!/^https:/.test(href)){e.preventDefault();return}
+  try{const c=sessionStorage.getItem("fbclid"),u=new URL(href);if(c&&!u.searchParams.has("fbclid")){u.searchParams.set("fbclid",c);a.href=u.href}}catch(_){}
+};
 }
 </script>
 </body>
